@@ -5,15 +5,15 @@ SDK version: (for CBSP) Android 9.0 (Pie)
 
 # Running the project on Android Studio:
 
-0) Import project from version control
+**0) Import project from version control**
 
-1) If there's no "run" option after importing the project, try:
+**1) If there's no "run" option after importing the project, try:**
 
 	Click Run on the menu and then Edit Configurations… then click on Android Application on the left and click the + button. Choose Android Application from the pop-up menu. Then pick the module (it's normally app or something like that). Then click apply and ok.
 
 	If you have more errors after that, try to re-import the project in Android Studio
 
-2) Sync project with Gradle files:
+**2) Sync project with Gradle files:**
 
 	File > Sync Project with Gradle Files
 
@@ -26,4 +26,4 @@ SDK version: (for CBSP) Android 9.0 (Pie)
 
 
 
-	If something still is not working, Build -> Rebuild Project may be required or delete it and import from github again.
+	If something is still not working, Build -> Rebuild Project may be required or delete it and import from github again.
